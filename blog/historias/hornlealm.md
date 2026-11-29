@@ -16,7 +16,7 @@ estado: publicado
 ---
 [[entradilla:Una montaña muy exigente e interesante]]
 
-### El punto de partida
+###El punto de partida
 
 [[fotos:2,3,4,5]]
 
